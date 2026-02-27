@@ -1,0 +1,269 @@
+Game opens to black screen
+
+"snowcorp games" fade into white smoke
+
+Federation Wreslting Manager
+
+New Game
+Resume Game - larger
+
+Multiplayer - greyed out not available
+Settings
+
+
+Option resume will resume the game
+
+option settings will allow you to adjust volume, graphic settings, resolution size and any shortcut keys and whatnot. lets allow the player to adjust any setting that doesnt effect the game to there liking without being to complicated. controller support is important.
+
+option multiplayer is for us to work on in the future 
+
+
+Option new game will let you choose between RPG or Sandbox, both can have a difficulty setting easy medium or hard.
+
+Sandbox will bring you to settings like starting money, oponenents, and all the custimizeable options in the world.
+
+Easy should be focused on just a fun play threw experience without failer, challanges but nothing hard while keeping the game light hearted but touching the basic elements of all mechanics in the game
+
+normal should be very humerous and experience every aspect of the game with being able to see success making deicsions with ways to improve from mistakes thrown in to help keep you on track
+
+hard should be difficult, without aids but as long as you follow game mechanics it should allow a fun experince
+
+super series mode is dark and gritty and offers a hardcore element to the game with death and rated r content not made for all directors cut
+
+zombobwe dirt wreslting becomes available after completing the game in any difficulty and will be a easy mode standalone short comedic experience as a reward for thows who enjoyed the game.
+
+
+
+selecting rpg mode
+
+Rpg mode.
+
+Your working for the biggest wrastling promotion on the planet WWG world wreslting giants. Your backstage in gorilla during the largest show for the pay per view and the world heavy weight champion Burt Hard is going to defeat Dhawn Masters in a retirement match. The boss has set Burt the champion and heel to win and Dhawn the face to loose as his contract is over after some disputes and he will be leaving to another promotion. 
+
+You talk to Dhawn Masters backstage ( always give the player a few options, make them always matter )
+
+Make sure after he does his signature move on you, line up dead center in the ring and wait for his submission finisher, we want you looking into the camera crying in pain when you tap, the fans love you and they should remember you
+
+Dawn can say somthing like prefering to not tap, perhaps i pass out
+
+No the boss needs you to tap
+i think that could work
+It would look alot better if you tapped to put over Burt Hard
+Burt Hard loves to cry, lets not make this a big deal
+
+Example of options in dialog
+
+Someone yells Dhawn there ready for you and he runs threw the cutains and the pyro goes off and you sit at your seat.
+
+Time passes as your browseing emails that are not important and make you look distracted
+
+The boss starts yelling
+
+you look at your teleprompter and Dhawn dident sell the finisher and setup in the wrong spots near the ropes, once the submission applys he no sells it and gives the camera the finger, reverses does his signature bitter bruised broadkick which happens to hit for real instead of a nice slide off the face and the champ goes down and gets pined. a new champion is made
+
+everyones screaming backstage
+
+medics are called to check on burt, it looks bad, he may never wresstle again
+
+the crowed goes wild for Dhawns heal turn and new champion not knowing hes leaving as they have a new champion, he grabs the mic and tells them tommorow night he will be live on WWA Wrestling with attutide and storms off backstage
+
+Backstage a fight breaks out in gorilla and the boss gets a punch in the face.
+
+The boss stands up and says how did this happen where is 
+
+and then we ask for your name
+
+and then the boss will say it doesnt matter what your trash name is your fired get out of my building.
+
+all your hopes and dreams are crushed, you worked your way up for this role doing every small job in this company.
+
+you open your mail and due to the legal reasons in which you were fired you were awarded a small (large) amount of money and you think mayby you can show him and make your own company
+
+the game starts
+
+choose your company name
+
+we are going to need to buy a ring, 3 sizes available at different price points, superstars dont work well in small rings and amatures dont work well in big ones, will we use rope or wire, what kind of cushions? lets find ways to spend money here small details but also include a basic set of 1 2 3 incase u dont want to nit pick every detail
+
+hire staff, sometimes wreslters also can do staff jobs but are all your areas covered even if there wrestling? you can get - to things if not. accidents can happen, mistakes can be made. profesional stars wont do this work in there contracts.
+
+writers, announcers, refs, person to ring the bell, audio, video, cameraman-or more, basicly everything you would need to run a company doctors interviewers comentary
+
+hire wrestlers, you need a minimum of 2 and well thats not going to make alot of money, should be a big list of wreslters available but some are locked behind managers and wont evne speak to you, the roster should show if there working for other promotions as you will need to check when there contracts end if there willing to break, if there interested and how much it would take. very large roster is extremely important and we will allow import database for us to pull from so players can create there own or import there wwe or aew favorits and so forth.
+
+I feel like the game should have a timer that runs, progressing threwout the week giving you a sense of urgency to get things done, we can allow them to pause the game. save and resume at any point of the entire game.
+
+to book a venue you gotta find whats available and where ( cost of logistics ) and actualy book it and make schedule everyone to show up
+
+we can input staff members to take on these roles, then you can micro manage, only book colleges, areanas, book a weekly arena show all around the country
+
+things you can do a few times and then choose to micromanage threw automated employees
+
+We can do this for every job
+
+introduce how it works, introduce what does what, introduce a employee that can take over the role for a cost, set filters how they work and operate.
+
+from here out its a week by week descision tree of tools and assets and comunications and logistics and crew and staff and wresltlers and drama
+
+one hard part is how to impliment your wrestlers storylines, so we need a searchable database of as many differnt story lines they can use keywords to bring up which we can inpuut wrstler names into the viarables of the storyline. some can be short, long term
+
+booking promos
+
+filming time
+
+editing time
+
+release time
+
+you shoudl be getting constant emails from employees abnout questions and giving you all control
+
+all while managing the schedule
+
+micromanaging will be key
+
+eventualy you will unlock everything, have it automated and your more so just sleecting matchs and story lines and hireing wreslters and amanging contracts
+
+even your finance employees can make mistakes, so money can be lost if deiscisons are not careful
+
+you also need money so some corperate ass kissing is sometimes neeeded
+
+the rpg storyline element is not very big, theres no weekly dialog its basicly going to rpg you into a situation and then its going to feel far more like a game or simulator from there where you create the rpg
+
+im always open for dicussion on game play elements
+
+a good ui is most important and should probably reflect a laptop tablet or phone or all of the above.
+
+perhaps our view should be a desk behidn gorilla, a small tv that displays results and wreslters images and stats and your selected options
+
+a phone that you can text people to check on status or change settings of there tasks or manage there contracts or tell them somthing private like hey i need you to win this match at all costs
+
+a laptop that lets you go threw emails, which should be constant, they will give the sense of urgency
+
+website shows news, ruhmors, social media other promotions, whos hot, whos not, contracts ending? injurys?
+
+money is going to be huge, small amounts of dollars should always be trickiling out for wages costs new matts every time theres blood or cleaning  just always bleeding money but when you make it its big
+
+merchandise is huge
+
+t shirts, fake belts, foam fingers, signed photographs, meet and greets
+
+also security is huge, dont need any fan problems during a match or behind scenes, security shoudl always pop up as a threat we face even if its rare you often dont know you need it unless you dont have it or until you do.
+
+because we are not working with alot of visuals, no animated fights or anything we need the ui to be easy to use, easy to navigate, straight forward and function well.
+
+we should always advance to the show, or the timer runs out and we dont put one on and bleed money
+
+results should have random factors or based on descsions you made booking matchs to see who wins or looses, moral, health, fitness, physic, ability, stardom should all be factors. if they dont get paid enough mayby they dont work hard enough. 
+
+week 1 kinda gets old, so lets focus on first quarter earnings second quarter and such with leadup to big events being key. buildup to big matchs without getting stale or injured or wreslters leaving. for a champ to stay on top should take constant good storylines or fans should get bored with them. the pop of the crowed matters so lets get a pop meter for each show or match.
+
+belts
+
+champion, tag team champion, womens champion
+
+players can create there own championship belts beyond that, sometimes croweds take to them, sometimes they dont. belts cost money and can work up to being great trophys in the industry but need investment of good champions storylines matchs and have a legacy of there own. you should also be able to steal belts from other organizations and even retire them
+
+lets make belts a big thing, after all thats the thing wrestlers fight for and its often ignored
+
+lets display wrestlers like baseball cards, stats, always track wins and looss's, names hight wieght billed out of how much there worth age health moral anything we can add.
+
+booking shows can be a white board we can select stars and put there cards into slots
+can drag belts
+select match types, have many with factors that reflect all our mechanics built into each
+
+are you going to leave it random or choose a winner or let the wrestlers decide
+
+this can be a thing for wrestlers, some may be good at creative some may not, same with employees you hire not all are good
+
+fueds are huge, this happens behind scenes, on socials, irl, in the ring, storyline and breaking kay fabe.
+
+this game is not about creating a wrestler and playing as him, its about being everything else
+
+if we could have a tv where our little workers even if they look like little rim worlds go out and start setting up the ring and everything that would be amazing but idk our capabilityies, its not like we need to ineract with it much but a small visable of what workers are oding perhaps you can call them and ask why they been in the port o potty for 2 hours or get off your phone and back to work
+
+the idea is you become the boss you hated at the begginig and get all the glory
+
+or you become loved but face the cost of making deicisions that favour peoples likeness
+
+the game should be a morality choosen nightmare dark and gritty
+
+wreslters will die from drugs
+wreslters will assault people in bars
+wreslters will get assaulted by fans
+stalkers will threaten your wrestlers
+steriods and head trama
+
+the game focus is money and mortality balancing popularity at the cost of likeness
+
+will the company propser but you fail
+will you prosper but the wrestlers fail
+how does one effect the other
+
+whats improtant and we can bounce ideas and math there is developing the back end mechanicly system
+
+money can be adjusted during playtest to make sure its playable and rewards and punishments workout
+
+however the morality the popularitty and how fans like matchs and based off what factors and all thows behind the scene number systems id like to see visualised as players have to balance there choices but we dont alwayus want to give them a alarm that there failing in this rea
+
+where you are hosting an event matters
+eu fans are very outgoing and loud and chearful and you want to capture all of that, but they like long drawn out good quality matchs with athletaism and there favort stars speacily if they are from there.
+
+american fans in the north like really hardcore wreslting 
+
+canadains like technical wrestlers and canadain wreslters
+
+mexican love light weight and high flying wrestlers
+
+we can add more based on some basic research
+
+the option to insult the home town is also a great way to get the crowed booing for you to gain heat
+
+remmeber heat is great for heels bad for faces, a face needs respect honor and pride of the fans. these atributes should be reflected as a heal that looses heat and is not treated like a heal or vise versa looses alot of fans fast.
+
+fans like a full card with multiple matchs and styles with a healthy mix of entertainment. you should have a strong intro and a strong ending but also not loose fans in between. dont want anyone changing the channel on us or walking away or going for food so try to place lower matchs in pre shows, after shows or inbetween bigger matchs mid card. we shouldent restrict the match card size but fans generaly dont want to sit somewhere for to long, food and drinks are expensive and how are the quality of the chairs? comfort matters, a 2 night show might be a better choice then a super extended long night. match length limits can be set as a option and you can talk to wreslters writers managers and refs to try and improve your odds of making the match your desired legnth and outcomes. after all wreslting is not real, we are behind the curtains. perhaps you can fit in more promos, more comerical time, more setup videos, more extended entrance time for fans to yeet, concerts, personalitys, behind the scenes action, or a few extra matchs.
+
+promos should include intros, outtros, comedy, in the ring, out of the ring, social media, threats, going to the gm where you can get airtime if you decide, call out oponents, calling out anyone, will fight anyone, sitting in on comentary
+
+weapons should include chairs, tables, thumbtacks, staplers, batons, ladders, longer ladders, even longer ladders, kimbo sticks, 2x4, kitchen sink, insert wrestler gimick item name as every wrestler should have there own speacil item also
+
+matchs should have retirement matchs, person leaves your promotion
+hair vs hair, does not make a young athelete with hair happy, small chance for old athelete to like it business moral
+casket match, you actualy kill that wrestler for all promotions, unnatural wrestler types can come back from casket matchs
+ladder matchs
+hardcore matchs
+table matchs
+contract matchs get contract for belt
+number one contender tournament
+last man standing match, one player must give up
+i quit match where person quits the promotion, can be a good way to get rid of bad moral or unhappy contracts but really piss off fans sometimes or make them happy
+cage matchs, must escape over the cage, not threw the door, however lock can be set to be broken for quick escape win condition
+collosuim match, 30 wrestlers 1 min apart, must be thrown over the ropes and 2 feet on the floor, last wrestler in the ring wins gets opertunity at a tittle
+speacil guest referee
+mixed tag
+tag team
+singles
+triple threat
+4 way 4 wrestlers fight eachother
+must submit
+number one contender single
+number one contender tag
+championships can be put on the line for any match
+number one contender can be put on the line for any match
+faction battle 5 v 5, no rules, cage, each eliminated on give up, other faction must disband. 
+i want factions to be a big part of wrestlers, its extra merch that can be sold, can have faction run ins, support eachother, good way to build up a riseing star or turn someone or get a dq to build heat for a hero to have to fight threw all odds. faces beating crazy odds is always a fan favorit.
+fans should talk about up and comers, what they liked, what they dident like, most of these should be a reflection on the changes happening behind the scenes but some of it should be just absoult blanent comedic rubish, if 1 fan doesnt like somthing its small but if we get a few reports then it should be a clue to the player. 
+
+social media you can add restrictions in contracts or wrestlerss can talk treash and start fueds outside of the ring and writers or cross promotion, can use this or it can ruin you, choices you make have to matter. wrestlers need to be held liable or they may start talking trash about your promotion if there unhappy, will you pay to keep them quiet  or use it to your advantage. social media is a great way to market
+
+people dont like seeing empty seats, it kills the experience so gageing the event location and venue is important, also going to a city with hundreds of thousands of people that cant get a ticket becuase you underbooked is also negative so keeping an eye on stats and historical data will matter
+
+a report that you can always retrieve if you keep records in your email organized should show the results from every show, attendance, money made, money spent, merch, popularity, rateings, injuries, unknown costs, security issues everything a basic rundown with more information then your going to want to glance at
+
+bigger the roster the better, users need to be able to have tons of wrestlers to choose from
+
+theres alot of information being added to each wrestler so lets keep all viaraibles as options for a create a wrestler option in the start menu
+
+allow these to save and export/import we will find a way in the future to add these to a steam comunity contributions
+
+
+
